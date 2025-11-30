@@ -1,0 +1,110 @@
+# Blender 3.6.5 MTL File: 'blue car .blend'
+# www.blender.org
+
+newmtl Material
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/Concrete033_2K-PNG_color GL.png
+map_Ns textures/Concrete033_2K-PNG_Roughness.png
+map_refl E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/Concrete033_2K-PNG_metal GL.png
+map_Bump -bm 0.200000 E:/my work/blender project/my cars/my first car/Concrete033_2K-PNG/Concrete033_2K-PNG_NormalDX.png
+
+newmtl black
+Ka 0.400000 0.400000 0.400000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Kd E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/black color.png
+map_Ns E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/black roughness.png
+map_refl E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/black metal.png
+map_Bump -bm 0.500000 E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/black normal.png
+
+newmtl car_body
+Ka 0.400000 0.400000 0.400000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Kd E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/car body color.png
+map_Ns E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/car body roughness.png
+map_refl E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/car body metal.png
+map_Bump -bm 0.500000 E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/car body normal.png
+
+newmtl frame
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Kd textures/frame color.png
+map_Ns textures/frame roughness.png
+map_refl textures/frame metal.png
+map_Bump -bm 0.200000 textures/frame normal.png
+
+newmtl glass
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/glass color.png
+map_Ns E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/glass roughness.png
+map_refl E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/glass metal.png
+map_Bump -bm 0.200000 E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/glass normal.png
+
+newmtl glass.001
+Ka 0.400000 0.400000 0.400000
+Ks 0.500000 0.500000 0.500000
+Ke 1.661813 1.144296 0.266965
+Ni 1.450000
+d 1.000000
+illum 3
+map_Kd E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/car body color.png
+map_Ns E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/car body roughness.png
+map_refl E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/car body metal.png
+map_Bump -bm 1.000000 E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/car body normal.png
+
+newmtl mirror
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/Side mirror color.png
+map_Ns E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/Side mirror roughness.png
+map_refl E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/Side mirror metal.png
+map_Bump -bm 1.000000 E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/Side mirror normal.png
+
+newmtl side_mirror
+Ka 0.400000 0.400000 0.400000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Kd E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/Side mirror color.png
+map_Ns E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/Side mirror roughness.png
+map_refl E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/Side mirror metal.png
+map_Bump -bm 1.000000 E:/my work/blender project/my cars/my first car/my first car/export vision/final export/textures/Side mirror normal.png
+
+newmtl weel
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd textures/plastic_0022_color_2k.png
+map_Ns textures/plastic_0022_roughness_2k.png
+map_refl textures/plastic_0022_ao_2k.png
+map_Bump -bm 1.000000 textures/plastic_0022_normal_2k.png
